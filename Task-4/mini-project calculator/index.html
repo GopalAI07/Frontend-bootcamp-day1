@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mini Project Calculator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="calculator">
+            <form id="calculator">
+                <input type="text" id="cal-input" readonly>
+
+                <div class="cal">
+
+                    <div class="operation">
+                        <button type="button"
+                            onclick="appendValue('+')">+</button>
+                        <button type="button"
+                            onclick="appendValue('-')">-</button>
+                        <button type="button"
+                            onclick="appendValue('*')">*</button>
+                        <button type="button"
+                            onclick="appendValue('/')">/</button>
+                        <button type="button" onclick="calculate()" id="btn-equal">=</button>
+                    </div>
+
+                    <div class="values">
+                        <button type="button"
+                            onclick="appendValue('1')">1</button>
+                        <button type="button"
+                            onclick="appendValue('2')">2</button>
+                        <button type="button"
+                            onclick="appendValue('3')">3</button>
+                        <button type="button"
+                            onclick="appendValue('4')">4</button>
+                        <button type="button"
+                            onclick="appendValue('5')">5</button>
+                        <button type="button"
+                            onclick="appendValue('6')">6</button>
+                        <button type="button"
+                            onclick="appendValue('7')">7</button>
+                        <button type="button"
+                            onclick="appendValue('8')">8</button>
+                        <button type="button"
+                            onclick="appendValue('9')">9</button>
+                        <button type="button" onclick="appendValue('0')"
+                            id="btn-zero">0</button>
+
+                        <button type="button" class="clear" id="btn-clear" onclick="cleardisplay()">
+                            X
+                        </button>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

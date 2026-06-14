@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>lobash-debouncing</title>
+        <link rel="stylesheet" href="style.css">
+        <script
+            src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    </head>
+    <body>
+        <h1>Lodash Debounce Example</h1>
+
+        <label>Without Debounce (calls on every keystroke):</label>
+        <input type="text" id="normal" placeholder="Type something..." />
+
+        <label>With Lodash Debounce (waits 500ms):</label>
+        <input type="text" id="debounced" placeholder="Type something..." />
+
+        <div class="stats">
+            <p>Normal Input - API calls: <strong id="normalCount">0</strong></p>
+            <p>Debounced Input - API calls: <strong
+                    id="debouncedCount">0</strong></p>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

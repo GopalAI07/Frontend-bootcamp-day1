@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" class="css">
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+</head>
+<body>
+    <div class="sticky">
+      <h1>Lodash Throttle Example</h1>
+      <p>Scroll down to see the difference!</p>
+
+      <div class="stats">
+        <p>Normal scroll events: <strong id="normalCount">0</strong></p>
+        <p>
+          Throttled events (1 per second):
+          <strong id="throttledCount">0</strong>
+        </p>
+        <p>Current scroll position: <strong id="scrollPos">0</strong>px</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 200px;">
+      <h2>Keep scrolling...</h2>
+      <p>Notice how throttled events fire much less frequently!</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

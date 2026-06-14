@@ -1,0 +1,104 @@
+:root {
+  --primary: #007bff;
+  --text: #222;
+}
+
+.flex-box {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+}
+
+.item {
+  background: #007bff;
+  padding: 20px;
+  color: white;
+  border-radius: 8px;
+}
+
+.grid-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card{
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+  width:100px;
+  height: 100px;
+}
+
+button {
+  background:lightblue;
+  color:black;
+  font-size: 23px;
+  border-radius: 20px;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: rgb(30, 187, 239); 
+  color: white;                     
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: coral;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+h1 {
+  color: var(--primary);
+}
+
+p {
+  color: var(--text);
+}
+
+@media (min-width: 768px) {
+  .item {
+    padding: 40px;
+  }
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .flex {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
